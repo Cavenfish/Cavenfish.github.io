@@ -63,10 +63,15 @@ person doing their job rather than having the AI do their job for them.
 I touched a bit on how the "AI Overview" feature in Google has replaced StackExchange and sometimes
 even documentation for certain packages. This can be a benefit when used as a learning tool. In
 particular, AI can give you more tailored examples of how to use certain packages for your specific
-use case. This speeds up the development process by reducing the amount of time spent search for
+use case. This speeds up the development process by reducing the amount of time spent searching for
 explanations of how certain methods work, or how to implement something. Similarly, AI can be useful
 for navigating unfamiliar repos. Querying AI about the complex architecture of a repo or where in a
 repo a certain task is performed can greatly speed up the initial stages of working in a new repo.
+
+<!--
+    - AI can catch vulnerabilities
+    - Quickly rewirte legacy codebases into another language
+ -->
 
 ## The Bad
 
@@ -100,9 +105,11 @@ lacks the respect for the person that wrote the code. It indirectly communicates
 not worth the time it would take to review it, which is a different type of selfishness but still an
 act of valuing personal time more than the time of another.
 
-<!-- Making people dumber -->
+<!-- Another issue comes up when teams become overly relient on AI, they can quickly lose the mental
+model of their codebase. Without someone, or a collection of people, having a mental model of the
+codebase then small bugs become large problems and major issues are nearly impossible to solve. -->
 
-<!-- Losing the creative part of software -->
+<!-- teams quickly lose the mental model of their codebase -->
 
 ## The Ugly
 
@@ -140,5 +147,7 @@ developer to quickly build out a new feature, combined with the incentives for d
 ends up dominated by developers shipping new features. Even the best developers ship features with
 some amount of tech debt, this is no different for AI models. The result is more code that needs to
 be maintained, which no one rewards or enjoys, and more tech debt that needs to be addressed.
+
+<!-- Losing the value of learning a skill -->
 
 <!-- Crushing the spirit of the good engineers out there by the weight of code review -->
