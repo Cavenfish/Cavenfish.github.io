@@ -5,7 +5,7 @@ date = "2026-12-"
 taxonomies = { tags = ["Academia", "Software Engineering", "Ramble"] }
 +++
 
-I spent nearly 12 years in academia, and now I've been a software engineer (SWE) for, at the time of
+I spent nearly 10 years in academia, and now I've been a software engineer (SWE) for, at the time of
 writing this, 5 months. Clearly, I have a lot more experience on one side than the other. Even with
 my short tenture in software, I still feel I've noticed a huge amount of similarities between
 academia and software engineering.
@@ -37,12 +37,12 @@ university departments tend to specialize in a handful of research topics.
 
 ### Time
 
-Personally, I spent nearly 4-years in this rung. My second semester of undergrad I started working
-for Dr. Christopher J. Bennett as a URA, and continued until I graduated. This isn't uncommon for
-American academics, in fact, many of the ones that make it to the post-doc level have similar
-starts. For me, I was juggling classes, doing research, and a part-time job since URAs are usually
-unpaid. Given the amount of non-URA load students have during this time they typically will do
-**20-30 hours per week** of research.
+Personally, I spent about 2-years in this rung. My third year of undergrad I started working for Dr.
+Christopher J. Bennett as a URA, and continued until I graduated. This isn't uncommon for American
+academics, in fact, many of the ones that make it to the post-doc level have similar starts. For me,
+I was juggling classes, doing research, and a part-time job since URAs are usually unpaid. Given the
+amount of non-URA load students have during this time they typically will do **20-30 hours per
+week** of research.
 
 In software, its possible to start interning during your freshman year but very unlikely. More
 likely, they will start around their jounior year, and might do between 2-3 total internships before
@@ -52,8 +52,12 @@ to the intership, which means they usually put in **45-55 hours per week**.
 
 ### The Work
 
-In both cases much of the work you are given during this stage is grunt-work. Work that is not
-challenging and requires very little experience to complete but takes time to get it done.
+In both cases much of the work you are given during this stage is very low impact. In academia, it
+could doing a literature review, benchmarking methodologies, running simple but repetative
+experiments, or any other easy but time consuming task that helps the research group get more data
+or better data. Similarly, SWE interns are often tasked with make a simple internal tool or fixing
+small bugs. Overall the projects given to you at this stage are projects where if you make a mistake
+it does not slow the company or research group down.
 
 ## Entry Level
 
@@ -71,28 +75,29 @@ degree in Europe is less common, instead they will typically do one research pro
 year in the second year of their Masters degree. Regardless of this difference, the graduate
 research assistant (GRA) and the junior dev are mirrored rungs of the career ladder.
 
+Within this stage I'm also including the mid-level SWE, which is comporable to the senior PhD
+student (PhD student in their last 2 years). In both cases they have roughly 2 years of experince at
+the junior level, and the scope of their work is similar. I still consider both of these as entry
+level because the scale of the ownership is still minimal and most often they are not tackling big
+picture questions.
+
 ### The Work
 
 - low ownership with zero big picture
--
 
 ## Senior Level
+
+<!-- post-doc and senior -->
 
 - higher ownership, with some big picture
 - some supervision of others
 
 ## The Last Two Rungs
 
+<!-- prof and staff/principal -->
+
 - all big picture
 - lots of supervision
-
-```
-undergrad research assistant -> Ms research assistant -> PhD researcher -> post-doc -> prof
-```
-
-```
-intern -> junior -> mid -> senior -> staff -> principal
-```
 
 # Peer Review vs. Code Review
 
@@ -125,7 +130,21 @@ the two types of review. Even more interesting, to me at least, is the differenc
 
 ## Who reviews who?
 
-- peer review is anonymous; code review is not
+Scientific peer review is often single-blind (the authors don't know the reviewers names, but the
+reviewers know the authors names), and there is no guarantee that the authors will have ever worked
+with or met the reviewer. However, since science is about specializing there is often a small group
+of scientists qualified to review certain work. That group will also be the same group that
+regularly attends the important conferences for that topic, meaning that authors will typically have
+met the reviewer once. Furthermore, since scientists publish often and the pool of reviewers stays
+the same, they evetually will recognize the reviewer comments and be able to de-anonymize the
+reviwer. Additionally, when submitting a paper to a journal the authors can recommend other
+scientists to serve as reviewers, and the selection for reviewers is then at the discretion of the
+editor (whom typically selects the recommend people). All of this is to say that although peer
+review is single-blind, it more often is "single-near-sighted" (not always, but most times you have
+a hunch about who the reviewers are).
+
+Code review on the other hand is not anonymous
+
 - you work with the code reviewer but you dont with the peer reviewer
 - code review is similar to PI comments on papers, but even the PI needs to be reviewed
 
